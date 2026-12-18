@@ -1,0 +1,26 @@
+/*edit root for another colors and don't forget the " ; "*/
+
+:root {
+    --pink: #ff8ad6;
+    --black: #000;
+    --pinkc: #dd98c5;
+    --pinkst: #ff00d2;
+    --red: #f00;
+}
+
+/*change this for fonts that you like*/
+
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+*:not(i):not([class*="icon"]):not([class*="Icon"]):not([class*="fa-"]):not(.material-icons) {
+  font-family: 'VT323', 'Terminus', 'Fixedsys', monospace !important;
+}
+
+/*these tags are almost everthing on the page*/
+
+h1, h2, h3, h4, a, p, span,
+.title, .ytListItemViewModelTrailing, .ytSpecButtonShapeNextMainstagePadding,
+#collapse, #owner-sub-count {
+    color: var(--pinkc) !important;
+    text-shadow: 0 0 8px var(--pink) !important;
+}
